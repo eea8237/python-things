@@ -3,6 +3,7 @@ Class for solving the discrete log problem.\n
 Author: Esther Arimoro
 """
 import math
+
 def brute_force(a, b, p):
     """
     solve for x in the equation a^x = b mod p using brute force
